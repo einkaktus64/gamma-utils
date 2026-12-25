@@ -112,7 +112,9 @@ jobs:
           git add horizon-mod.toml
           git commit -m "chore(release): v$next [release-bot]"
           git tag "v$next"
-          git push origin HEAD:main "refs/tags/v$next"
+          # Use a PAT so the tag push triggers the release workflow (GITHUB_TOKEN
+          # pushes do not trigger new workflow runs).
+          git push "https://x-access-token:${{ secrets.RELEASE_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:main "refs/tags/v$next"
           echo "Cut v$next: the tag push triggers the release job."
 
   release:
