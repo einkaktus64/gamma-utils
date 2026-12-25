@@ -1,6 +1,6 @@
 id = "gamma_utils"
 name = "Gamma Utils"
-version = "0.1.1"
+version = "0.1.2"
 description = "Adjusts the game's brightness/gamma with fullbright support and an on-screen display."
 authors = ["ein_kaktus_"]
 api = "0.2"
