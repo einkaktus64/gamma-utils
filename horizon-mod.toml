@@ -1,0 +1,16 @@
+id = "gamma_utils"
+name = "Gamma Utils"
+version = "0.1.0"
+description = "Adjusts the game's brightness/gamma with fullbright support and an on-screen display."
+authors = ["ein_kaktus_"]
+api = "0.2"
+side = "client"
+# Required by the manifest format for every mod: this mod reads vanilla's
+# graphics options through the registries registrar, which is what this
+# capability covers.
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
